@@ -2,7 +2,7 @@
   "expo": {
     "name": "VizBuy",
     "slug": "vizbuy",
-    "version": "1.0.3",
+    "version": "1.0.4",
     "orientation": "portrait",
     "icon": "./assets/images/vizbuy-icon.png",
     "scheme": "vizbuy",
@@ -11,14 +11,14 @@
       "icon": "./assets/images/vizbuy-icon.png"
     },
     "android": {
-      "package": "com.vizbuy.app",
-      "versionCode": 4,
       "adaptiveIcon": {
         "backgroundColor": "#6B1F2A",
         "foregroundImage": "./assets/images/vizbuy-icon.png",
         "monochromeImage": "./assets/images/vizbuy-icon.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.enyaw.vizbuy",
+      "versionCode": 5
     },
     "web": {
       "output": "server",
